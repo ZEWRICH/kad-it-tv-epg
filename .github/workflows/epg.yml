@@ -30,6 +30,10 @@ jobs:
           python3 vyber.py guides.json kanaly.txt custom.channels.xml
       - name: Stažení programu
         working-directory: iptv-epg
+        # m.tv.sms.cz podepisuje TLS 1.2 starým algoritmem; OpenSSL v Node ho při výchozí úrovni odmítne
+        # („tls12_check_peer_sigalg: wrong signature type“, běh 16. 12.). Čte se jen veřejný program.
+        env:
+          NODE_OPTIONS: --tls-cipher-list=DEFAULT@SECLEVEL=0
         run: |
           npm ci --no-audit --no-fund
           npm run grab --- --channels=../custom.channels.xml --output=../guide.xml --days=3 --maxConnections=6 --gzip || true
