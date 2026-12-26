@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_10TV" lang="en" xmltv_id="10TV.in@SD">10TV</channel>
+  <channel site="tv.mail.ru" site_id="1821" lang="ru" xmltv_id="1HDMusicTelevision.ru@HD">1 HD Music Television</channel>
+  <channel site="m.tv.sms.cz" site_id="RTVS+24" lang="sk" xmltv_id="24.sk@SD">RTVS 24</channel>
+  <channel site="mi.tv" site_id="ar#24-7-canal-de-noticias" lang="es" xmltv_id="247CanaldeNoticias.ar@SD">24/7 Canal de Noticias</channel>
+  <channel site="m.tv.sms.cz" site_id="Canal+24+Horas" lang="es" xmltv_id="24Horas.es@SD">Canal 24 Horas</channel>
+  <channel site="epg.iptvx.one" site_id="xabar24" lang="ru" xmltv_id="24KZ.kz@SD">Хабар 24</channel>
+  <channel site="turksatkablo.com.tr" site_id="1403" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="cgates.lt" site_id="2tv" lang="lt" xmltv_id="2TV.lt@SD">2TV</channel>
+  <channel site="tv.blue.ch" site_id="394" lang="tr" xmltv_id="360.tr@SD">360</channel>
+  <channel site="epg.iptvx.one" site_id="360-news" lang="ru" xmltv_id="360News.ru@SD">360° Новости</channel>
+  <channel site="m.tv.sms.cz" site_id="360TuneBox" lang="en" xmltv_id="360TuneBox.nl@SD">360TuneBox</channel>
+  <channel site="epg.iptvx.one" site_id="365-dnej" lang="ru" xmltv_id="365daysTV.ru@SD">365 дней ТВ</channel>
+  <channel site="m.tv.sms.cz" site_id="4Fun+Dance" lang="pl" xmltv_id="4FunDance.pl@SD">4Fun Dance</channel>
+  <channel site="m.tv.sms.cz" site_id="4Fun.TV" lang="pl" xmltv_id="4FunTV.pl@SD">4Fun.TV</channel>
+  <channel site="tataplay.com" site_id="774" lang="en" xmltv_id="4TVNews.in@SD">4tv News</channel>
+  <channel site="epg.iptvx.one" site_id="4ever-music" lang="ru" xmltv_id="4everMusic.ua@SD">4ever Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_7S_MUSIC" lang="en" xmltv_id="7SMusic.in@SD">7S Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9X_JALWA" lang="en" xmltv_id="9XJalwa.in@SD">9X Jalwa</channel>
+  <channel site="dishtv.in" site_id="90012" lang="en" xmltv_id="9XJhakaas.in@SD">9X Jhakaas</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9XM" lang="en" xmltv_id="9XM.in@SD">9XM</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9X_TASHAN" lang="en" xmltv_id="9XTashan.in@SD">9X Tashan</channel>
+  <channel site="epg.iptvx.one" site_id="amedia1" lang="ru" xmltv_id="A1.ru@SD">А1</channel>
+  <channel site="mi.tv" site_id="ar#america-24" lang="es" xmltv_id="A24.ar@SD">A24</channel>
+  <channel site="ipko.tv" site_id="a2-cnn" lang="sq" xmltv_id="A2CNN.al@SD">A2 CNN</channel>
+  <channel site="m.tv.sms.cz" site_id="AMC" lang="cs" xmltv_id="AMCEurope.uk@CzechRepublic">AMC</channel>
+  <channel site="m.tv.sms.cz" site_id="AXN+Black" lang="cs" xmltv_id="AXNBlack.us@CzechRepublic">AXN Black</channel>
+  <channel site="m.tv.sms.cz" site_id="AXN+White" lang="cs" xmltv_id="AXNWhite.us@CzechRepublic">AXN White</channel>
+  <channel site="m.tv.sms.cz" site_id="AXN+White" lang="cs" xmltv_id="AXNWhite.us@SD">AXN White</channel>
+  <channel site="shahid.mbc.net" site_id="986014" lang="ar" xmltv_id="AbdulmajeedAbdullah.sa@SD">عبدالمجيد عبدالله</channel>
+  <channel site="tv.blue.ch" site_id="1949" lang="hr" xmltv_id="AdriaMusicTelevision.de@SD">ADRIA MUSIC TELEVISION</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-6533e9b1df3ccc650a965646" lang="en" xmltv_id="AdventureEarth.de@SD">Adventure Earth</channel>
+  <channel site="shahid.mbc.net" site_id="49923733029294" lang="ar" xmltv_id="AlArabiyaPrograms.ae@SD">العربية برامج</channel>
+  <channel site="bein.com" site_id="entertainment#26" lang="ar" xmltv_id="AlJazeeraDocumentary.qa@SD">26</channel>
+  <channel site="tvhebdo.com" site_id="ahc/AHC" lang="fr" xmltv_id="AmericanHeroesChannel.us@SD">American Hero Channel</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5e84f54a82f05300080e6746" lang="en" xmltv_id="AmericasTestKitchen.us@SD">America's Test Kitchen</channel>
+  <channel site="teliatv.ee" site_id="en#31" lang="en" xmltv_id="AnimalPlanet.ru@SD">Animal Planet</channel>
+  <channel site="m.tv.sms.cz" site_id="AnimalPlanet+UK" lang="en" xmltv_id="AnimalPlanet.uk@SD">AnimalPlanet UK</channel>
+  <channel site="ontvtonight.com" site_id="us#69047235/animal-planet-east" lang="en" xmltv_id="AnimalPlanet.us@East">Animal Planet (East)</channel>
+  <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@HD">Animal Planet</channel>
+  <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
+  <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-656fbd05cb7e8e6a9bc3f372" lang="es" xmltv_id="ArchivosForenses.us@Spain">Archivos Forenses</channel>
+  <channel site="m.tv.sms.cz" site_id="Arena+Sport+1" lang="sk" xmltv_id="ArenaSport1.sk@SD">Arena Sport 1</channel>
+  <channel site="m.tv.sms.cz" site_id="Arena+Sport+2" lang="sk" xmltv_id="ArenaSport2.sk@SD">Arena Sport 2</channel>
+  <channel site="epg.iptvx.one" site_id="arsenaltv" lang="ru" xmltv_id="Arsenal.ru@SD">Арсенал ТВ</channel>
+  <channel site="shahid.mbc.net" site_id="1001845" lang="ar" xmltv_id="AsharqDiscovery.sa@SD">الشرق ديسكفري</channel>
+  <channel site="shahid.mbc.net" site_id="997605" lang="ar" xmltv_id="AsharqDocumentary.sa@SD">Asharq Documentary</channel>
+  <channel site="singtel.com" site_id="5256" lang="en" xmltv_id="AsianFoodNetwork.sg@Vietnam">AFN (HD)</channel>
+  <channel site="watch.whaletvplus.com" site_id="931186243466302968" lang="en" xmltv_id="AutenticHistory.de@SD">Autentic History</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="BBCEarth.uk@Czechia">BBC Earth</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="BBCEarth.uk@Hungary">BBC Earth</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="BBCEarth.uk@Romania">BBC Earth</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="BBCEarth.uk@Turkiye">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6414a73254c537d12d8073d7" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-630905af0417b7074a4ad95e" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="m.tv.sms.cz" site_id="BBC+Four" lang="en" xmltv_id="BBCFour.uk@UK">BBC Four</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-608aec5fa09205002da4f28f" lang="en" xmltv_id="Backstage.us@SD">Complex TV</channel>
+  <channel site="m.tv.sms.cz" site_id="Barrandov+Krimi" lang="cs" xmltv_id="BarrandovKrimi.cz@SD">Barrandov Krimi</channel>
+  <channel site="i.mjh.nz" site_id="Flash/epg#quicktake" lang="en" xmltv_id="BloombergOriginals.us@SD">Bloomberg Originals</channel>
+  <channel site="watch.whaletvplus.com" site_id="530040610393425513" lang="en" xmltv_id="BloombergOriginals.us@US">Bloomberg Originals</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-639a0b83812b6c1429f7acd1" lang="en" xmltv_id="BritBoxMysteries.us@SD">BritBox Mysteries</channel>
+  <channel site="m.tv.sms.cz" site_id="CCTV9" lang="en" xmltv_id="CCTV9.cn@SD">CCTV9</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#cgtn-documentary" lang="hr" xmltv_id="CGTNDocumentary.cn@SD">CGTN Documentary</channel>
+  <channel site="m.tv.sms.cz" site_id="CNN+Prima+News" lang="cs" xmltv_id="CNNPrimaNews.cz@SD">CNN Prima News</channel>
+  <channel site="m.tv.sms.cz" site_id="%C8T1" lang="cs" xmltv_id="CT1.cz@SD">T1</channel>
+  <channel site="m.tv.sms.cz" site_id="%C8T2" lang="cs" xmltv_id="CT2.cz@SD">T2</channel>
+  <channel site="m.tv.sms.cz" site_id="%C8T24" lang="cs" xmltv_id="CT24.cz@SD">T24</channel>
+  <channel site="m.tv.sms.cz" site_id="%C8T+%3AD" lang="cs" xmltv_id="CTDecko.cz@SD">T :D</channel>
+  <channel site="m.tv.sms.cz" site_id="%C8T4+Sport" lang="cs" xmltv_id="CTSport.cz@SD">T4 Sport</channel>
+  <channel site="programtv.onet.pl" site_id="kuchnia-489" lang="pl" xmltv_id="CanalPlusKuchnia.pl@SD">CANAL+ KUCHNIA</channel>
+  <channel site="m.tv.sms.cz" site_id="Cartoon+Network" lang="cs" xmltv_id="CartoonNetworkCEE.uk@CzechRepublic">Cartoon Network</channel>
+  <channel site="mujtvprogram.cz" site_id="73" lang="en" xmltv_id="CartoonitoCEE.uk@Czechia">Cartoonito</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/es#60ed5fb9c4716d0007d180c5" lang="es" xmltv_id="CazadordeHomicidas.us@Spain">Cazador de Homicidas</channel>
+  <channel site="watch.whaletvplus.com" site_id="989293714931712088" lang="en" xmltv_id="ChinaTravel.cn@SD">China Travel</channel>
+  <channel site="m.tv.sms.cz" site_id="Cinemax+2" lang="cs" xmltv_id="Cinemax2CentralEurope.hu@SD">Cinemax 2</channel>
+  <channel site="m.tv.sms.cz" site_id="Cinemax" lang="cs" xmltv_id="CinemaxCentralEurope.hu@SD">Cinemax</channel>
+  <channel site="tvpassport.com" site_id="the-cooking-channel-hd/8113" lang="en" xmltv_id="CookingChannel.us@SD">The Cooking Channel HD</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5f07e9fdf313eb0041bbecda" lang="en" xmltv_id="CookingPanda.us@SD">Cooking Panda</channel>
+  <channel site="visionplus.id" site_id="00000000000000000251" lang="en" xmltv_id="DensFoodChannel.id@SD">DENS Food Channel</channel>
+  <channel site="m.tv.sms.cz" site_id="Disney+Channel" lang="cs" xmltv_id="DisneyChannel.cz@SD">Disney Channel</channel>
+  <channel site="tvprofil.com" site_id="hu/tvmusor#disney-channel-hu" lang="hr" xmltv_id="DisneyChannel.hu@SD">Disney Channel HU</channel>
+  <channel site="m.tv.sms.cz" site_id="Disney+Junior" lang="en" xmltv_id="DisneyJunior.cz@SD">Disney Junior</channel>
+  <channel site="m.tv.sms.cz" site_id="STV2" lang="cs" xmltv_id="Dvojka.sk@SD">STV2</channel>
+  <channel site="siba.com.co" site_id="485" lang="es" xmltv_id="ElGourmet.ar@Panregional">EL GOURMET</channel>
+  <channel site="mi.tv" site_id="ar#el-gourmet" lang="es" xmltv_id="ElGourmet.ar@South">El Gourmet</channel>
+  <channel site="m.tv.sms.cz" site_id="Eurosport+1" lang="cs" xmltv_id="Eurosport1.fr@Czechia">Eurosport 1</channel>
+  <channel site="m.tv.sms.cz" site_id="Eurosport+2" lang="cs" xmltv_id="Eurosport2.fr@Czechia">Eurosport 2</channel>
+  <channel site="m.tv.sms.cz" site_id="Film%2B" lang="cs" xmltv_id="FilmPlus.cz@SD">Film+</channel>
+  <channel site="tataplay.com" site_id="117" lang="en" xmltv_id="FoodFood.in@SD">Food Food</channel>
+  <channel site="horizon.tv" site_id="10056" lang="en" xmltv_id="FoodNetwork.hu@SD">Food Network HD</channel>
+  <channel site="tv.blue.ch" site_id="1348" lang="it" xmltv_id="FoodNetwork.it@SD">Food Network IT</channel>
+  <channel site="epg.iptvx.one" site_id="food-network" lang="ru" xmltv_id="FoodNetwork.us@East">Food Network</channel>
+  <channel site="mi.tv" site_id="ar#food-network" lang="es" xmltv_id="FoodNetworkLatinAmerica.us@Panregional">Food Network</channel>
+  <channel site="tataplay.com" site_id="1030" lang="en" xmltv_id="Foodxp.uk@SD">Food XP</channel>
+  <channel site="superguidatv.it" site_id="gambero-rosso-hd/sky-intrattenimento/100" lang="it" xmltv_id="GamberoRossoChannel.it@SD">Gambero Rosso HD</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5b4e99f4423e067bd6df6903" lang="en" xmltv_id="GordonRamsaysHellsKitchen.us@SD">Gordon Ramsay's Hell's Kitchen</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5f8746eabd529300418246d9" lang="en" xmltv_id="GustoTV.ca@SD">GUSTOTV</channel>
+  <channel site="m.tv.sms.cz" site_id="HaHa+TV" lang="cs" xmltv_id="HAHATV.sk@SD">HaHa TV</channel>
+  <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ2200009C2" lang="en" xmltv_id="Hungry.us@SD">Hungry</channel>
+  <channel site="m.tv.sms.cz" site_id="STV1" lang="cs" xmltv_id="Jednotka.sk@SD">STV1</channel>
+  <channel site="m.tv.sms.cz" site_id="Kino+Barrandov" lang="cs" xmltv_id="KinoBarrandov.cz@SD">Kino Barrandov</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#kitchentv" lang="hr" xmltv_id="KitchenTV.rs@SD">KitchenTV</channel>
+  <channel site="m.tv.sms.cz" site_id="Love+Nature" lang="cs" xmltv_id="LoveNature.ca@4KCzechia">Love Nature</channel>
+  <channel site="m.tv.sms.cz" site_id="Love+Nature" lang="cs" xmltv_id="LoveNature.ca@Czechia">Love Nature</channel>
+  <channel site="m.tv.sms.cz" site_id="Minimax" lang="cs" xmltv_id="MinimaxCEE.cz@SD">Minimax</channel>
+  <channel site="m.tv.sms.cz" site_id="National+Geographic+HD" lang="cs" xmltv_id="NationalGeographic.cz@SD">National Geographic HD</channel>
+  <channel site="m.tv.sms.cz" site_id="National+Geographic+Wild" lang="cs" xmltv_id="NationalGeographicWild.cz@SD">National Geographic Wild</channel>
+  <channel site="m.tv.sms.cz" site_id="%D3%E8ko" lang="cs" xmltv_id="Ocko.cz@SD">ko</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#bab0626ab5655e569790befb4522806a" lang="en" xmltv_id="bonappetit.us@SD">Bon Appetit</channel>
+  <channel site="m.tv.sms.cz" site_id="ducktv+plus" lang="cs" xmltv_id="ducktvPLUS.sk@SD">ducktv plus</channel>
+  <channel site="m.tv.sms.cz" site_id="Food+Network" lang="en" xmltv_id="FoodNetworkEMEA.us@SD">Food Network</channel>
+  <channel site="m.tv.sms.cz" site_id="History+Channel" lang="cs" xmltv_id="History.cz@SD">History Channel</channel>
+  <channel site="musor.tv" site_id="ID" lang="hu" xmltv_id="InvestigationDiscovery.hu@SD">ID (HD)</channel>
+  <channel site="mujtvprogram.cz" site_id="384" lang="cs" xmltv_id="InvestigationDiscoveryEurope.us@SD">Investigation Discovery</channel>
+  <channel site="horizon.tv" site_id="10087" lang="sk" xmltv_id="JimJam.hu@Czechia">JimJam</channel>
+  <channel site="m.tv.sms.cz" site_id="Jim+Jam" lang="cs" xmltv_id="JimJamEurope.uk@SD">Jim Jam</channel>
+  <channel site="m.tv.sms.cz" site_id="Love+Nature" lang="cs" xmltv_id="LoveNature.ca@SD">Love Nature</channel>
+  <channel site="mncvision.id" site_id="463" lang="en" xmltv_id="LoveNature.ca@HD">Love Nature HD</channel>
+  <channel site="m.tv.sms.cz" site_id="M%F2au+TV" lang="cs" xmltv_id="MnauTV.cz@SD">Mau TV</channel>
+  <channel site="m.tv.sms.cz" site_id="Nickelodeon" lang="cs" xmltv_id="Nickelodeon.cz@SD">Nickelodeon</channel>
+  <channel site="m.tv.sms.cz" site_id="Nicktoons" lang="cs" xmltv_id="Nicktoons.cz@SD">Nicktoons</channel>
+  <channel site="m.tv.sms.cz" site_id="%D3%E8ko+Black" lang="cs" xmltv_id="OckoBlack.cz@SD">ko Black</channel>
+  <channel site="m.tv.sms.cz" site_id="%D3%E8ko+Expres" lang="cs" xmltv_id="OckoExpres.cz@SD">ko Expres</channel>
+  <channel site="m.tv.sms.cz" site_id="%D3%E8ko+Star" lang="cs" xmltv_id="OckoStar.cz@SD">ko Star</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima" lang="cs" xmltv_id="Prima.cz@SD">Prima</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+Cool" lang="cs" xmltv_id="PrimaCool.cz@SD">Prima Cool</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+Krimi" lang="cs" xmltv_id="PrimaKrimi.cz@SD">Prima Krimi</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+LOVE" lang="cs" xmltv_id="PrimaLove.cz@SD">Prima LOVE</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+MAX" lang="cs" xmltv_id="PrimaMax.cz@SD">Prima MAX</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+Show" lang="cs" xmltv_id="PrimaShow.cz@SD">Prima Show</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+Star" lang="cs" xmltv_id="PrimaStar.cz@SD">Prima Star</channel>
+  <channel site="m.tv.sms.cz" site_id="Prima+ZOOM" lang="cs" xmltv_id="PrimaZoom.cz@SD">Prima ZOOM</channel>
+  <channel site="m.tv.sms.cz" site_id="Retro+Music" lang="cs" xmltv_id="RetroMusicTV.cz@SD">Retro Music</channel>
+  <channel site="m.tv.sms.cz" site_id="%8Al%E1gr+Muzika" lang="cs" xmltv_id="SlagerMuzika.cz@SD">lgr Muzika</channel>
+  <channel site="m.tv.sms.cz" site_id="%8Al%E1gr+Origin%E1l" lang="cs" xmltv_id="SlagerOriginal.cz@SD">lgr Originl</channel>
+  <channel site="m.tv.sms.cz" site_id="Spektrum" lang="cs" xmltv_id="Spektrum.cz@SD">Spektrum</channel>
+  <channel site="m.tv.sms.cz" site_id="Spektrum+Home" lang="cs" xmltv_id="SpektrumHome.cz@SD">Spektrum Home</channel>
+  <channel site="m.tv.sms.cz" site_id="Sport1" lang="cs" xmltv_id="Sport1.cz@SD">Sport1</channel>
+  <channel site="m.tv.sms.cz" site_id="Sport1" lang="cs" xmltv_id="Sport1.cz@HD">Sport1</channel>
+  <channel site="m.tv.sms.cz" site_id="Sport2" lang="cs" xmltv_id="Sport2.cz@SD">Sport2</channel>
+  <channel site="m.tv.sms.cz" site_id="Sport2" lang="cs" xmltv_id="Sport2.cz@HD">Sport2</channel>
+  <channel site="m.tv.sms.cz" site_id="Seznam.cz+TV" lang="cs" xmltv_id="TelevizeSeznam.cz@SD">Seznam.cz TV</channel>
+  <channel site="m.tv.sms.cz" site_id="The+Fishing+and+Hunting" lang="cs" xmltv_id="TheFishingHuntingChannel.hu@SD">The Fishing and Hunting</channel>
+  <channel site="m.tv.sms.cz" site_id="The+Fishing+and+Hunting" lang="cs" xmltv_id="TheFishingHuntingChannel.hu@HD">The Fishing and Hunting</channel>
+  <channel site="m.tv.sms.cz" site_id="Travel+Channel" lang="cs" xmltv_id="TravelChannelEMEA.uk@SD">Travel Channel</channel>
+  <channel site="m.tv.sms.cz" site_id="Travelxp+HD" lang="cs" xmltv_id="Travelxp.in@4KCzechia">Travelxp HD</channel>
+  <channel site="m.tv.sms.cz" site_id="Travelxp+HD" lang="cs" xmltv_id="Travelxp.in@Czechia">Travelxp HD</channel>
+  <channel site="m.tv.sms.cz" site_id="Barrandov" lang="cs" xmltv_id="TVBarrandov.cz@SD">Barrandov</channel>
+  <channel site="m.tv.sms.cz" site_id="Noe" lang="cs" xmltv_id="TVNoe.cz@SD">Noe</channel>
+  <channel site="m.tv.sms.cz" site_id="Paprika" lang="cs" xmltv_id="TVPaprika.cz@SD">Paprika</channel>
+  <channel site="mujtvprogram.cz" site_id="13" lang="cs" xmltv_id="ViasatExplore.cz@SD">Viasat Explorer</channel>
+  <channel site="m.tv.sms.cz" site_id="Viasat+History" lang="cs" xmltv_id="ViasatHistory.cz@SD">Viasat History</channel>
+  <channel site="m.tv.sms.cz" site_id="Viasat+Nature" lang="cs" xmltv_id="ViasatNature.cz@SD">Viasat Nature</channel>
+  <channel site="m.tv.sms.cz" site_id="SENZI" lang="cs" xmltv_id="Senzi.sk@SD">SENZI</channel>
+  <channel site="m.tv.sms.cz" site_id="RTVS+%8Aport" lang="cs" xmltv_id="Sport.sk@SD">RTVS port</channel>
+  <channel site="m.tv.sms.cz" site_id="TA3" lang="cs" xmltv_id="TA3.sk@SD">TA3</channel>
+  <channel site="m.tv.sms.cz" site_id="Turbo+TV" lang="cs" xmltv_id="TurboTV.sk@SD">Turbo TV</channel>
+  <channel site="mujtvprogram.cz" site_id="268" lang="sk" xmltv_id="TV8.sk@SD">TV 8</channel>
+  <channel site="m.tv.sms.cz" site_id="CETV" lang="cs" xmltv_id="TVCentral.sk@SD">CETV</channel>
+  <channel site="m.tv.sms.cz" site_id="Telev%EDzia+Doln%FD+Kub%EDn" lang="cs" xmltv_id="TVDK.sk@SD">Televzia Doln Kubn</channel>
+  <channel site="m.tv.sms.cz" site_id="Lux" lang="cs" xmltv_id="TVLux.sk@SD">Lux</channel>
+  <channel site="chaines-tv.orange.fr" site_id="90528" lang="fr" xmltv_id="TVPanorama.sk@SD">PANORAMA DRAMA</channel>
+  <channel site="m.tv.sms.cz" site_id="TV+Pova%9Eie" lang="cs" xmltv_id="TVPovazie.sk@SD">TV Povaie</channel>
+  <channel site="m.tv.sms.cz" site_id="TV+RAJ" lang="cs" xmltv_id="TVRaj.sk@SD">TV RAJ</channel>
+  <channel site="m.tv.sms.cz" site_id="Romana" lang="cs" xmltv_id="TVRomana.sk@SD">Romana</channel>
+  <channel site="horizon.tv" site_id="10039" lang="sk" xmltv_id="TVRuzinov.sk@SD">TV Ruzinov HD</channel>
+  <channel site="m.tv.sms.cz" site_id="Severka" lang="cs" xmltv_id="TVSeverka.sk@SD">Severka</channel>
+  <channel site="m.tv.sms.cz" site_id="Vega" lang="cs" xmltv_id="TVVega.sk@SD">Vega</channel>
+  <channel site="m.tv.sms.cz" site_id="Nick+Jr." lang="cs" xmltv_id="NickJr.cz@SD">Nick Jr.</channel>
+  <channel site="m.tv.sms.cz" site_id="Story4" lang="cs" xmltv_id="Story4.hu@Czechia">Story4</channel>
+</channels>
